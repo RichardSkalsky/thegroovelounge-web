@@ -1,0 +1,184 @@
+{
+  "number": "011",
+  "slug": "same-time-same-place",
+  "title": "Same Time, Same Place",
+  "subtitle": "Soul & R&B, 1972–2002",
+  "date": "2026-12-04",
+  "publish_at": "2026-12-04T20:00:00Z",
+  "duration": "57 min",
+  "artists": [
+    "Barbara Mason",
+    "Billy Paul",
+    "Shirley Murdock",
+    "Teddy Pendergrass"
+  ],
+  "tags": [
+    "soul",
+    "rb",
+    "oldies",
+    "old-school",
+    "neo-soul"
+  ],
+  "mixcloud_key": "same-time-same-place",
+  "teaser": "Twelve soul records about the love that lives in whispers — the other woman, the stolen hour, the secret kept in a record box.",
+  "description": "Soul has always been bravest when it sings about what can't be said out loud. Tonight I followed one thread from the beginning to the end: the voice of the woman you don't usually hear, the ritual of a borrowed hour, the weight of guilt arriving slowly, and the conversation that tries — carefully, without drama — to put something back together.\n\nAlong the way there's a letter from Thomas in Leeds, who found a Teddy Pendergrass single in his late father's record box with a woman's name written on the sleeve in his father's handwriting. That name wasn't his mother's. I tried to answer him with music.\n\nI close with a record from my mother's shelf — one she never explained, and that I still play without fully understanding why she had it. Some things you carry without knowing the story. That's enough.\n\n— Simone",
+  "quote": "The records in your father's collection aren't a confession — they're chapters, and some chapters belong only to the person who lived them.",
+  "home_quote": {
+    "text": "Some songs end. *That one simply stops.*",
+    "context": "On Roberta Flack & Donny Hathaway, Where Is the Love"
+  },
+  "tracklist": [
+    {
+      "type": "track",
+      "start": 0,
+      "artist": "Barbara Mason",
+      "title": "From His Woman to You",
+      "year": "1974",
+      "year_edited": true
+    },
+    {
+      "type": "chapter",
+      "start": 275,
+      "title": "On Billy Paul"
+    },
+    {
+      "type": "track",
+      "start": 288,
+      "artist": "Billy Paul",
+      "title": "Me and Mrs. Jones (Single Version)",
+      "year": "1972"
+    },
+    {
+      "type": "chapter",
+      "start": 497,
+      "title": "On Brenda & The Tabulations"
+    },
+    {
+      "type": "track",
+      "start": 532,
+      "artist": "Brenda & The Tabulations",
+      "title": "One Girl Too Late",
+      "year": "1973"
+    },
+    {
+      "type": "chapter",
+      "start": 706,
+      "title": "On Roberta Flack & Donny Hathaway"
+    },
+    {
+      "type": "track",
+      "start": 734,
+      "artist": "Roberta Flack & Donny Hathaway",
+      "title": "Where Is the Love",
+      "year": "1972"
+    },
+    {
+      "type": "chapter",
+      "start": 883,
+      "title": "On Dexter Wansel"
+    },
+    {
+      "type": "track",
+      "start": 917,
+      "artist": "Dexter Wansel",
+      "title": "The Sweetest Pain",
+      "year": "1979"
+    },
+    {
+      "type": "chapter",
+      "start": 1240,
+      "title": "On René & Angela"
+    },
+    {
+      "type": "track",
+      "start": 1247,
+      "artist": "René & Angela",
+      "title": "Secret Rendezvous",
+      "year": "1981"
+    },
+    {
+      "type": "chapter",
+      "start": 1490,
+      "title": "Notes from the lounge"
+    },
+    {
+      "type": "track",
+      "start": 1495,
+      "artist": "The Love Unlimited Orchestra",
+      "title": "Midnight Groove (Single Version)",
+      "year": "1975"
+    },
+    {
+      "type": "chapter",
+      "start": 1705,
+      "title": "On Teddy Pendergrass"
+    },
+    {
+      "type": "track",
+      "start": 1772,
+      "artist": "Teddy Pendergrass",
+      "title": "It Should've Been You",
+      "year": "1991"
+    },
+    {
+      "type": "chapter",
+      "start": 2003,
+      "title": "On Bobby Womack"
+    },
+    {
+      "type": "track",
+      "start": 2023,
+      "artist": "Bobby Womack",
+      "title": "I Wish He Didn't Trust Me So Much",
+      "year": "1985"
+    },
+    {
+      "type": "chapter",
+      "start": 2238,
+      "title": "On Shirley Murdock"
+    },
+    {
+      "type": "track",
+      "start": 2249,
+      "artist": "Shirley Murdock",
+      "title": "As We Lay",
+      "year": "1986"
+    },
+    {
+      "type": "chapter",
+      "start": 2597,
+      "title": "On Syleena Johnson"
+    },
+    {
+      "type": "track",
+      "start": 2618,
+      "artist": "Syleena Johnson",
+      "title": "Guess What",
+      "year": "2002"
+    },
+    {
+      "type": "chapter",
+      "start": 2818,
+      "title": "On Latimore"
+    },
+    {
+      "type": "track",
+      "start": 2823,
+      "artist": "Latimore",
+      "title": "Let's Straighten It Out",
+      "year": "1974"
+    },
+    {
+      "type": "chapter",
+      "start": 3113,
+      "title": "On Surface"
+    },
+    {
+      "type": "track",
+      "start": 3139,
+      "artist": "Surface",
+      "title": "The First Time",
+      "year": "1990"
+    }
+  ]
+}
