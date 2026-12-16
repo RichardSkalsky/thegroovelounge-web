@@ -20,6 +20,8 @@
     });
   }));
 
+  const loadedAt = Date.now();   // nyhetsbrevet: robotar som skickar direkt eller på under ett par sekunder stoppas i API:t
+
   async function post(path, body) {
     if (!api) throw new Error("offline");
     const r = await fetch(api.replace(/\/$/, "") + path, {
@@ -81,7 +83,7 @@
       const btn = f.querySelector("button[type=submit]");
       btn.disabled = true;
       try {
-        await post("/v1/newsletter", { email: d.get("email"), website: d.get("website") });
+        await post("/v1/newsletter", { email: d.get("email"), website: d.get("website"), elapsed: Date.now() - loadedAt });
         f.reset();
         if (s) s.textContent = "Almost there. Check your inbox and click the link in my email to confirm.";
       } catch (e) {
